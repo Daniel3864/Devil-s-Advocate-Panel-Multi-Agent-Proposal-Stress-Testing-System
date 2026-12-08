@@ -1,0 +1,14 @@
+{
+  "Agri-Tech Crop Disease App": {
+    "domain": "Agri-Tech / Rural AI",
+    "proposal": "Build a mobile app that lets rural dairy and crop farmers take smartphone photos of sick leaves or cattle symptoms and receive instant AI disease diagnoses and treatment recommendations in local languages, monetized via a ₹199/month subscription."
+  },
+  "Campus Lecture Auto-Summarizer": {
+    "domain": "EdTech / Student Tool",
+    "proposal": "Create a web platform where college students upload recorded lecture audio and PDFs to automatically generate exam flashcards, mind maps, and predicted viva questions before semester exams."
+  },
+  "Quick-Commerce Delivery ETA Optimizer": {
+    "domain": "Logistics / Operations",
+    "proposal": "Deploy an ML model that predicts late-night quick-commerce delivery delays and re-attempt risks in real time, automatically reassigning orders or alerting customers before SLA breaches happen."
+  }
+}
