@@ -17,20 +17,20 @@ Early-stage ideas often fail due to unexamined assumptions around technical feas
 git clone [https://github.com/Daniel3864/Devil-s-Advocate-Panel-Multi-Agent-Proposal-Stress-Testing-System.git](https://github.com/Daniel3864/Devil-s-Advocate-Panel-Multi-Agent-Proposal-Stress-Testing-System.git)
 cd Devil-s-Advocate-Panel-Multi-Agent-Proposal-Stress-Testing-System
 
-# Create and Activate a Virtual Environment
+### Create and Activate a Virtual Environment
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
-# Install Dependencies
+### Install Dependencies
 pip install -r requirements.txt
 
-# Configure Environment Variables
+### Configure Environment Variables
 GEMINI_API_KEY=your_api_key_here
 
-# Running the Application
+### Running the Application
 streamlit run app.py
 
-## Project Structure
+### Project Structure
 
 ````text
 
