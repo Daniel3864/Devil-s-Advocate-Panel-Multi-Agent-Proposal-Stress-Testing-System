@@ -13,28 +13,7 @@ Early-stage ideas often fail due to unexamined assumptions around technical feas
 * **Panel Chair Synthesis:** Consolidates competing critiques, trade-offs, and failure modes into an actionable verdict.
 * **Schema-Validated Outputs:** Uses **Pydantic** models to enforce consistent, structured data across extraction, critique, and synthesis stages.
 * **Interactive Streamlit UI & Sample Ideas:** Provides a clean interface to configure active advocates and strictness levels, test sample ideas from ``sample_ideas.json``, and inspect results.
-
-## Project Structure
-
-````text
-
-
-
-.
-├── app.py               # Streamlit user interface and workflow controls
-├── orchestrator.py      # Multi-agent execution, concurrency, and model configuration
-├── prompts.py           # Role prompts for brief extraction, advocates, and Panel Chair
-├── schemas.py           # Pydantic schemas for structured inputs and outputs
-├── sample_ideas.json    # Sample project proposals for quick testing
-├── requirements.txt     # Python package dependencies
-└── .gitignore           # Excludes virtual environments, secrets, and cache files
-
-
-
-
-
-
-# Clone Repository
+* # Clone Repository
 git clone [https://github.com/Daniel3864/Devil-s-Advocate-Panel-Multi-Agent-Proposal-Stress-Testing-System.git](https://github.com/Daniel3864/Devil-s-Advocate-Panel-Multi-Agent-Proposal-Stress-Testing-System.git)
 cd Devil-s-Advocate-Panel-Multi-Agent-Proposal-Stress-Testing-System
 
@@ -50,4 +29,23 @@ GEMINI_API_KEY=your_api_key_here
 
 # Running the Application
 streamlit run app.py
+
+## Project Structure
+
+````text
+
+├── app.py               # Streamlit user interface and workflow controls
+├── orchestrator.py      # Multi-agent execution, concurrency, and model configuration
+├── prompts.py           # Role prompts for brief extraction, advocates, and Panel Chair
+├── schemas.py           # Pydantic schemas for structured inputs and outputs
+├── sample_ideas.json    # Sample project proposals for quick testing
+├── requirements.txt     # Python package dependencies
+└── .gitignore           # Excludes virtual environments, secrets, and cache files
+
+
+
+
+
+
+
 
