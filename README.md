@@ -17,6 +17,9 @@ Early-stage ideas often fail due to unexamined assumptions around technical feas
 ## Project Structure
 
 ````text
+
+
+
 .
 ├── app.py               # Streamlit user interface and workflow controls
 ├── orchestrator.py      # Multi-agent execution, concurrency, and model configuration
@@ -25,3 +28,26 @@ Early-stage ideas often fail due to unexamined assumptions around technical feas
 ├── sample_ideas.json    # Sample project proposals for quick testing
 ├── requirements.txt     # Python package dependencies
 └── .gitignore           # Excludes virtual environments, secrets, and cache files
+
+
+
+
+
+
+# Clone Repository
+git clone [https://github.com/Daniel3864/Devil-s-Advocate-Panel-Multi-Agent-Proposal-Stress-Testing-System.git](https://github.com/Daniel3864/Devil-s-Advocate-Panel-Multi-Agent-Proposal-Stress-Testing-System.git)
+cd Devil-s-Advocate-Panel-Multi-Agent-Proposal-Stress-Testing-System
+
+# Create and Activate a Virtual Environment
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+
+# Install Dependencies
+pip install -r requirements.txt
+
+# Configure Environment Variables
+GEMINI_API_KEY=your_api_key_here
+
+# Running the Application
+streamlit run app.py
+
